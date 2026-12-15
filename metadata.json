@@ -1,0 +1,6 @@
+{
+  "name": "Iris Classifier & Neural Network Explorer",
+  "description": "Interactive Iris dataset explorer, neural network training & prediction, layer visualization, mathematical formula step-by-step breakdown, and feature species range comparisons.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
